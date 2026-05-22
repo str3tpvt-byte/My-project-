@@ -1,1 +1,1 @@
-Some code here
+print("Hello, Git!")
